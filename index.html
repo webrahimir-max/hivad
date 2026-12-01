@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>سرویس سوفله‌خوری | هیواد دکور</title>
+<meta name="description" content="سرویس سوفله‌خوری هیواد دکور؛ مستقیم از تولیدی، پرداخت درب منزل و اقساطی، گارانتی دائم آبکاری.">
+<meta property="og:title" content="سرویس سوفله‌خوری | هیواد دکور">
+<meta property="og:image" content="main.jpg">
+<meta name="theme-color" content="#0f0d0b">
+<style>
+@font-face{font-family:V;src:url(Vazirmatn-Regular.ttf);font-weight:400;font-display:swap}
+@font-face{font-family:V;src:url(Vazirmatn-Bold.ttf);font-weight:700;font-display:swap}
+@font-face{font-family:V;src:url(Vazirmatn-Black.ttf);font-weight:900;font-display:swap}
+:root{
+ --ink:#0f0d0b;--ink2:#1a1612;--gold:#c9a45c;--gold2:#e8cf96;--goldD:#9a7a3a;
+ --cream:#f7f1e7;--cream2:#efe6d6;--txt:#2b241c;--mute:#7a6c5a;--line:rgba(201,164,92,.28);
+ --r:20px
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:V,Tahoma,sans-serif;background:var(--ink);color:var(--txt);line-height:1.85;-webkit-font-smoothing:antialiased;padding-bottom:84px}
+img{display:block;max-width:100%}
+.wrap{max-width:560px;margin:0 auto}
+.gold-text{background:linear-gradient(100deg,#b8913f,#f3dfa8 45%,#c9a45c 70%,#9a7a3a);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* demo ribbon */
+.ribbon{background:linear-gradient(90deg,#9a7a3a,#c9a45c,#9a7a3a);color:#1a1408;text-align:center;font-size:12px;font-weight:700;padding:6px 10px}
+
+/* header */
+header{display:flex;align-items:center;justify-content:space-between;padding:14px 18px;border-bottom:1px solid var(--line);background:var(--ink)}
+.brand{display:flex;align-items:center;gap:10px;color:#fff}
+.brand img{width:44px;height:44px;border-radius:50%;border:1px solid var(--gold)}
+.brand b{display:block;font-size:16px;font-weight:900}
+.brand small{display:block;font-size:11px;color:var(--gold2);opacity:.85;margin-top:-4px}
+.hdr-badge{font-size:11px;color:var(--gold2);border:1px solid var(--line);border-radius:999px;padding:4px 10px}
+
+/* gallery */
+.gal{position:relative;background:var(--ink)}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.track img{flex:0 0 100%;width:100%;aspect-ratio:4/5;object-fit:cover;scroll-snap-align:center}
+.gal .tag{position:absolute;top:14px;right:14px;background:rgba(15,13,11,.72);backdrop-filter:blur(6px);color:var(--gold2);font-size:12px;font-weight:700;border:1px solid var(--line);padding:5px 12px;border-radius:999px}
+.dots{position:absolute;bottom:14px;left:0;right:0;display:flex;justify-content:center;gap:6px}
+.dots i{width:7px;height:7px;border-radius:9px;background:rgba(255,255,255,.45);transition:.3s}
+.dots i.on{width:22px;background:var(--gold)}
+.thumbs{display:flex;gap:8px;padding:12px 18px;background:var(--ink)}
+.thumbs button{flex:1;border:1.5px solid transparent;border-radius:12px;overflow:hidden;padding:0;background:none;cursor:pointer;opacity:.6;transition:.2s}
+.thumbs button.on{border-color:var(--gold);opacity:1}
+.thumbs img{aspect-ratio:1;object-fit:cover;width:100%}
+
+/* main card */
+.main{background:var(--cream);border-radius:28px 28px 0 0;padding:26px 20px 8px;position:relative}
+.kicker{font-size:12px;color:var(--goldD);font-weight:700;letter-spacing:.3px}
+h1{font-size:28px;font-weight:900;line-height:1.5;color:var(--ink);margin-top:2px}
+.sub{color:var(--mute);font-size:14.5px;margin-top:4px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.chip{font-size:12px;background:#fff;border:1px solid var(--cream2);border-radius:999px;padding:4px 11px;color:var(--txt)}
+.chip b{color:var(--goldD)}
+
+.price{margin-top:20px;background:var(--ink);color:#fff;border-radius:var(--r);padding:18px;position:relative;overflow:hidden}
+.price:before{content:"";position:absolute;inset:0;background:radial-gradient(120% 80% at 100% 0,rgba(201,164,92,.25),transparent 60%)}
+.price>*{position:relative}
+.price .lbl{font-size:12px;color:var(--gold2)}
+.price .num{font-size:30px;font-weight:900;line-height:1.4}
+.price .num span{font-size:14px;font-weight:400;color:#d8ccb8;margin-right:4px}
+.pay{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:14px;background:rgba(255,255,255,.06);padding:5px;border-radius:14px}
+.pay button{font-family:inherit;font-size:12.5px;font-weight:700;color:#d8ccb8;background:none;border:0;border-radius:10px;padding:9px 4px;cursor:pointer;transition:.2s}
+.pay button.on{background:linear-gradient(135deg,#e8cf96,#c9a45c);color:#1a1408}
+.paynote{margin-top:12px;font-size:13.5px;color:#efe6d6;min-height:46px}
+.paynote b{color:var(--gold2)}
+
+.cta{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;margin-top:14px;font-family:inherit;font-size:16px;font-weight:900;color:#1a1408;background:linear-gradient(135deg,#f0dba6,#c9a45c 60%,#b38d45);border:0;border-radius:16px;padding:15px;cursor:pointer;box-shadow:0 8px 24px rgba(201,164,92,.35);text-decoration:none}
+
+/* trust */
+.trust{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+.t{background:#fff;border-radius:16px;padding:14px 12px;border:1px solid var(--cream2)}
+.t svg{width:26px;height:26px;stroke:var(--goldD);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.t b{display:block;font-size:14px;color:var(--ink);margin-top:6px}
+.t small{display:block;font-size:12px;color:var(--mute);line-height:1.7}
+
+section.blk{background:var(--cream);padding:26px 20px}
+.h2{font-size:20px;font-weight:900;color:var(--ink);display:flex;align-items:center;gap:10px}
+.h2:after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+.h2-sub{color:var(--mute);font-size:13.5px;margin-top:2px}
+
+.specs{margin-top:14px;background:#fff;border-radius:var(--r);border:1px solid var(--cream2);overflow:hidden}
+.specs div{display:flex;justify-content:space-between;gap:14px;padding:13px 16px;font-size:14px}
+.specs div+div{border-top:1px dashed var(--cream2)}
+.specs span{color:var(--mute);flex-shrink:0}
+.specs b{text-align:left;color:var(--ink)}
+
+.feat{display:grid;gap:10px;margin-top:14px}
+.f{display:flex;gap:12px;align-items:flex-start;background:#fff;border-radius:16px;padding:14px;border:1px solid var(--cream2)}
+.f i{flex:0 0 34px;height:34px;border-radius:50%;background:var(--ink);color:var(--gold2);display:grid;place-items:center;font-style:normal;font-weight:900;font-size:14px}
+.f b{display:block;color:var(--ink);font-size:14.5px}
+.f small{color:var(--mute);font-size:13px}
+
+/* dark story band */
+.band{background:var(--ink);color:#efe6d6;padding:30px 20px;text-align:center}
+.band img{width:64px;height:64px;border-radius:50%;margin:0 auto 10px;border:1px solid var(--gold)}
+.band h3{font-size:22px;font-weight:900}
+.band p{font-size:14px;color:#cbbfa9;margin-top:6px}
+.band .addr{display:inline-block;margin-top:14px;font-size:13px;border:1px solid var(--line);border-radius:999px;padding:6px 14px;color:var(--gold2)}
+
+/* related */
+.rel{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:14px -20px 0;padding:0 20px 6px;scrollbar-width:none}
+.rel::-webkit-scrollbar{display:none}
+.card{flex:0 0 62%;scroll-snap-align:start;background:#fff;border-radius:18px;overflow:hidden;border:1px solid var(--cream2)}
+.card img{aspect-ratio:4/5;object-fit:cover;width:100%}
+.card div{padding:10px 12px 12px}
+.card b{display:block;font-size:14px;color:var(--ink)}
+.card small{font-size:12.5px;color:var(--goldD);font-weight:700}
+
+/* form */
+.form{margin-top:14px;background:#fff;border-radius:var(--r);padding:16px;border:1px solid var(--cream2)}
+.form label{display:block;font-size:13px;color:var(--mute);margin:10px 0 4px}
+.form input,.form select{width:100%;font-family:inherit;font-size:15px;padding:12px 14px;border:1px solid var(--cream2);border-radius:12px;background:var(--cream);color:var(--ink);outline:none}
+.form input:focus,.form select:focus{border-color:var(--gold)}
+.qty{display:flex;align-items:center;gap:0;border:1px solid var(--cream2);border-radius:12px;overflow:hidden;width:max-content;background:var(--cream)}
+.qty button{width:44px;height:44px;border:0;background:none;font-size:20px;cursor:pointer;color:var(--ink)}
+.qty output{min-width:34px;text-align:center;font-weight:900}
+.sum{display:flex;justify-content:space-between;margin-top:14px;padding-top:12px;border-top:1px dashed var(--cream2);font-size:14px}
+.sum b{color:var(--ink);font-size:16px}
+.secure{font-size:12px;color:var(--mute);text-align:center;margin-top:10px}
+
+/* faq */
+details{background:#fff;border:1px solid var(--cream2);border-radius:14px;margin-top:10px;padding:0 16px}
+summary{list-style:none;cursor:pointer;padding:14px 0;font-weight:700;color:var(--ink);font-size:14.5px;display:flex;justify-content:space-between;gap:10px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--goldD);font-size:20px;line-height:1}
+details[open] summary:after{content:"–"}
+details p{padding:0 0 14px;font-size:13.5px;color:var(--mute)}
+
+footer{background:var(--ink);color:#8d806c;text-align:center;font-size:12px;padding:22px 20px 30px}
+footer a{color:var(--gold2);text-decoration:none}
+
+/* sticky */
+.sticky{position:fixed;bottom:0;left:0;right:0;z-index:20;background:rgba(15,13,11,.94);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom));transform:translateY(110%);transition:transform .35s}
+.sticky.show{transform:none}
+.sticky .in{max-width:560px;margin:0 auto;display:flex;align-items:center;gap:12px}
+.sticky .p{color:#fff;font-weight:900;font-size:16px;line-height:1.4}
+.sticky .p small{display:block;font-size:11px;font-weight:400;color:var(--gold2)}
+.sticky .cta{margin:0;width:auto;flex:1;padding:12px}
+
+/* modal */
+.modal{position:fixed;inset:0;z-index:30;background:rgba(10,8,6,.7);display:none;align-items:flex-end;justify-content:center}
+.modal.show{display:flex}
+.sheet{background:var(--cream);width:100%;max-width:560px;border-radius:26px 26px 0 0;padding:26px 22px 30px;text-align:center;animation:up .35s ease}
+@keyframes up{from{transform:translateY(40px);opacity:0}}
+.ok{width:64px;height:64px;border-radius:50%;margin:0 auto;background:var(--ink);display:grid;place-items:center}
+.ok svg{width:30px;stroke:var(--gold2);stroke-width:2.5;fill:none}
+.sheet h4{font-size:20px;font-weight:900;color:var(--ink);margin-top:12px}
+.sheet p{font-size:14px;color:var(--mute);margin-top:6px}
+.code{display:inline-block;margin-top:12px;font-weight:900;letter-spacing:1px;background:#fff;border:1px dashed var(--gold);border-radius:10px;padding:6px 14px;color:var(--ink)}
+.demo-note{font-size:12px;color:var(--goldD);margin-top:12px}
+.fade{opacity:0;transform:translateY(14px);transition:.6s}
+.fade.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<div class="ribbon">نمونه طراحی اختصاصی برای هیواد دکور</div>
+
+<header>
+  <div class="brand">
+    <img src="logo.jpg" alt="هیواد دکور">
+    <div><b>هیواد دکور</b><small>تولیدی ست پذیرایی · مشهد</small></div>
+  </div>
+  <span class="hdr-badge">مستقیم از تولیدی</span>
+</header>
+
+<div class="wrap">
+<div class="gal">
+  <div class="track" id="track">
+    <img src="main.jpg" alt="سرویس سوفله‌خوری هیواد دکور روی میز">
+    <img src="d-bowl.jpg" alt="سوفله‌خوری گرد با گل‌های طلایی">
+    <img src="d-dish.jpg" alt="پیرکس مستطیل روی پایه آبکاری‌شده">
+    <img src="d-salad.jpg" alt="کاسه پیرکس با پایه گل‌دار">
+  </div>
+  <span class="tag">✦ مناسب جهیزیه</span>
+  <div class="dots" id="dots"><i class="on"></i><i></i><i></i><i></i></div>
+</div>
+<div class="thumbs" id="thumbs">
+  <button class="on"><img src="main.jpg" alt=""></button>
+  <button><img src="d-bowl.jpg" alt=""></button>
+  <button><img src="d-dish.jpg" alt=""></button>
+  <button><img src="d-salad.jpg" alt=""></button>
+</div>
+
+<div class="main">
+  <div class="kicker">کالکشن سوفله‌خوری · هیواد دکور</div>
+  <h1>سرویس <span class="gold-text">سوفله‌خوری</span></h1>
+  <p class="sub">زیبایی توی جزئیاته؛ سوفله‌خوری‌ای که به میزت جلوه‌ی لوکس می‌ده و غذا رو گرم نگه می‌داره.</p>
+  <div class="chips">
+    <span class="chip"><b>✓</b> پیرکس وارداتی فرانسه</span>
+    <span class="chip"><b>✓</b> روی شعله مستقیم</span>
+    <span class="chip"><b>✓</b> شکستی نیست</span>
+  </div>
+
+  <div class="price">
+    <div class="lbl">قیمت کل سرویس</div>
+    <div class="num">۹٬۹۰۰٬۰۰۰<span>تومان</span></div>
+    <div class="pay" id="pay">
+      <button data-m="0" class="on">پرداخت آنلاین</button>
+      <button data-m="1">درب منزل</button>
+      <button data-m="2">اقساطی</button>
+    </div>
+    <div class="paynote" id="paynote"></div>
+    <a href="#order" class="cta">ثبت سفارش این سرویس</a>
+  </div>
+
+  <div class="trust">
+    <div class="t"><svg viewBox="0 0 24 24"><path d="M3 10l9-6 9 6v10H3z"/><path d="M9 20v-6h6v6"/></svg><b>پرداخت درب منزل</b><small>اول بسته رو تحویل بگیر، بعد پرداخت کن</small></div>
+    <div class="t"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg><b>گارانتی دائم آبکاری</b><small>آبکاری درجه یک با روکش نانو</small></div>
+    <div class="t"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="13" height="10" rx="1"/><path d="M16 10h3l2 3v4h-5"/><circle cx="7" cy="18" r="1.6"/><circle cx="18" cy="18" r="1.6"/></svg><b>ارسال به سراسر ایران</b><small>با بسته‌بندی شیک و مطمئن</small></div>
+    <div class="t"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M8 12h8M12 8v8"/></svg><b>خرید اقساطی</b><small>ماهی ۳ میلیون تومان</small></div>
+  </div>
+</div>
+</div>
+
+<section class="blk fade"><div class="wrap">
+  <div class="h2">مشخصات</div>
+  <div class="specs">
+    <div><span>جنس پایه‌ها و گل‌ها</span><b>آلومینیوم فشرده، آبکاری و روکش نانو</b></div>
+    <div><span>ظرف‌ها</span><b>پیرکس وارداتی فرانسه</b></div>
+    <div><span>استفاده</span><b>سرو و گرم نگه داشتن غذا، روی شعله مستقیم</b></div>
+    <div><span>ضمانت</span><b>گارانتی دائم آبکاری</b></div>
+    <div><span>خرید</span><b>عمده و تکی</b></div>
+  </div>
+
+  <div class="feat">
+    <div class="f"><i>۱</i><div><b>به هیچ عنوان شکستی نیست</b><small>پایه و گل‌ها آلومینیوم فشرده‌اند؛ برای مهمونی و استفاده روزمره، خیال‌تون از دوامش راحته.</small></div></div>
+    <div class="f"><i>۲</i><div><b>غذا تا آخر مهمونی گرم می‌مونه</b><small>پیرکس‌ها روی شعله مستقیم هم قابل استفاده‌ان.</small></div></div>
+    <div class="f"><i>۳</i><div><b>بخشی از یه کالکشن کامل</b><small>با قوری وارمر، سینی، رولت‌خوری و بقیه سرویس‌ها ست می‌شه؛ مخصوص جهیزیه.</small></div></div>
+  </div>
+</div></section>
+
+<div class="band fade">
+  <div class="wrap">
+    <img src="logo.jpg" alt="">
+    <h3 class="gold-text">مستقیم از تولیدی، بی‌واسطه</h3>
+    <p>ما خودمون تولیدکننده‌ایم؛ پس بدون واسطه سفارش می‌گیریم. هم تکی، هم عمده.</p>
+    <p style="margin-top:10px;color:var(--gold2);font-weight:700">بیش از ۱۸ هزار دنبال‌کننده در اینستاگرام</p>
+    <span class="addr">📍 خرید حضوری: مشهد، طبرسی شمالی ۴</span>
+  </div>
+</div>
+
+<section class="blk fade" id="order"><div class="wrap">
+  <div class="h2">ثبت سفارش</div>
+  <p class="h2-sub">بدون منتظر موندن برای جواب دایرکت؛ همین‌جا در یک دقیقه.</p>
+  <form class="form" id="form">
+    <label for="n">نام و نام خانوادگی</label>
+    <input id="n" required placeholder="مثلا: زهرا محمدی">
+    <label for="ph">شماره موبایل</label>
+    <input id="ph" required inputmode="numeric" placeholder="۰۹۱۲۰۰۰۰۰۰۰">
+    <label for="c">شهر</label>
+    <input id="c" required placeholder="مثلا: تهران">
+    <label for="pm">روش پرداخت</label>
+    <select id="pm">
+      <option value="0">پرداخت آنلاین</option>
+      <option value="1">پرداخت درب منزل</option>
+      <option value="2">اقساطی (ماهی ۳ میلیون)</option>
+    </select>
+    <label>تعداد سرویس</label>
+    <div class="qty"><button type="button" id="minus">−</button><output id="q">۱</output><button type="button" id="plus">+</button></div>
+    <div class="sum"><span>جمع سفارش</span><b id="total">۹٬۹۰۰٬۰۰۰ تومان</b></div>
+    <button class="cta" type="submit">ثبت سفارش</button>
+    <p class="secure">🔒 اطلاعات شما فقط برای ارسال سفارش استفاده می‌شه</p>
+  </form>
+</div></section>
+
+<section class="blk fade" style="padding-top:6px"><div class="wrap">
+  <div class="h2">بقیه کالکشن‌ها</div>
+  <div class="rel">
+    <div class="card"><img src="r-nilofar-sofle.jpg" alt="ست سوفله نیلوفر" loading="lazy"><div><b>ست سوفله نیلوفر</b><small>استعلام قیمت</small></div></div>
+    <div class="card"><img src="r-nilofar.jpg" alt="سرویس نیلوفر" loading="lazy"><div><b>سرویس نیلوفر ۴ تیکه</b><small>۱۹٬۶۰۰٬۰۰۰ تومان</small></div></div>
+    <div class="card"><img src="r-papion.jpg" alt="سرویس پاپیون" loading="lazy"><div><b>سرویس جهیزیه پاپیون ۱۷ تیکه</b><small>۱۷٬۶۰۰٬۰۰۰ تومان</small></div></div>
+    <div class="card"><img src="r-lilium.jpg" alt="کالکشن لیلیوم" loading="lazy"><div><b>سرویس کاربردی لیلیوم</b><small>۱۱٬۸۰۰٬۰۰۰ تومان</small></div></div>
+    <div class="card"><img src="r-pich.jpg" alt="سرویس پذیرایی پیچ" loading="lazy"><div><b>سرویس پذیرایی پیچ</b><small>استعلام قیمت</small></div></div>
+  </div>
+</div></section>
+
+<section class="blk fade" style="padding-top:6px"><div class="wrap">
+  <div class="h2">سؤال‌های پرتکرار</div>
+  <details><summary>پرداخت درب منزل یعنی چی؟</summary><p>سفارش رو ثبت می‌کنید و هزینه رو موقع تحویل بسته پرداخت می‌کنید.</p></details>
+  <details><summary>شرایط اقساط چطوره؟</summary><p>برای این سرویس، اقساط ماهی ۳ میلیون تومانه. جزئیات کامل بعد از ثبت سفارش هماهنگ می‌شه.</p></details>
+  <details><summary>به شهر ما هم ارسال دارید؟</summary><p>بله، ارسال به سراسر ایران و حتی خارج از کشور، با بسته‌بندی شیک و مطمئن.</p></details>
+  <details><summary>آبکاریش رنگ پس نمی‌ده؟</summary><p>آبکاری درجه یکه، روکش نانو داره و گارانتی دائم آبکاری همراهشه.</p></details>
+</div></section>
+
+<footer>
+  هیواد دکور · تولیدی ست پذیرایی و جهیزیه · مشهد<br>
+  نمونه طراحی شده توسط <a href="https://webrahim.ir">webrahim.ir</a> · قیمت‌ها از پست‌های پیج
+</footer>
+
+<div class="sticky" id="sticky"><div class="in">
+  <div class="p">۹٬۹۰۰٬۰۰۰ <small>تومان · یا ماهی ۳ میلیون</small></div>
+  <a href="#order" class="cta">ثبت سفارش</a>
+</div></div>
+
+<div class="modal" id="modal"><div class="sheet">
+  <div class="ok"><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></div>
+  <h4>سفارش‌تون ثبت شد</h4>
+  <p id="mtext">همکارهای ما برای هماهنگی ارسال باهاتون تماس می‌گیرن.</p>
+  <span class="code">کد پیگیری: HZ-<span id="code">۱۰۲۴</span></span>
+  <p class="demo-note">این صفحه نمونه است و سفارشی واقعا ثبت نمی‌شه.</p>
+  <button class="cta" id="close" type="button">باشه</button>
+</div></div>
+
+<script>
+const fa=n=>n.toLocaleString('fa-IR');
+const notes=[
+ 'پرداخت امن با <b>درگاه بانکی</b>؛ مشتری لازم نیست به کارت شخصی واریز کنه.',
+ 'اول بسته رو <b>تحویل بگیر</b>، بعد پرداخت کن. بدون هیچ نگرانی.',
+ 'خرید اقساطی با اقساط <b>ماهی ۳ میلیون تومان</b>.'
+];
+const pay=document.getElementById('pay'),note=document.getElementById('paynote'),pm=document.getElementById('pm');
+function setM(m){[...pay.children].forEach(b=>b.classList.toggle('on',b.dataset.m==m));note.innerHTML=notes[m];pm.value=m}
+pay.onclick=e=>{if(e.target.dataset.m)setM(e.target.dataset.m)};pm.onchange=()=>setM(pm.value);setM(0);
+
+const track=document.getElementById('track'),dots=[...document.querySelectorAll('#dots i')],th=[...document.querySelectorAll('#thumbs button')];
+track.addEventListener('scroll',()=>{const i=Math.round(Math.abs(track.scrollLeft)/track.clientWidth);dots.forEach((d,k)=>d.classList.toggle('on',k==i));th.forEach((d,k)=>d.classList.toggle('on',k==i))},{passive:true});
+th.forEach((b,i)=>b.onclick=()=>track.children[i].scrollIntoView({behavior:'smooth',inline:'center',block:'nearest'}));
+
+let q=1;const price=9900000,qo=document.getElementById('q'),tot=document.getElementById('total');
+function upd(){qo.textContent=fa(q);tot.textContent=fa(price*q)+' تومان'}
+document.getElementById('plus').onclick=()=>{if(q<10)q++;upd()};
+document.getElementById('minus').onclick=()=>{if(q>1)q--;upd()};
+
+const modal=document.getElementById('modal');
+document.getElementById('form').onsubmit=e=>{e.preventDefault();
+ const m=pm.value;document.getElementById('mtext').textContent=m==1?'سفارش با پرداخت درب منزل ثبت شد؛ برای هماهنگی ارسال باهاتون تماس می‌گیریم.':m==2?'درخواست خرید اقساطی ثبت شد؛ برای هماهنگی اقساط و ارسال باهاتون تماس می‌گیریم.':'پرداخت انجام شد؛ برای هماهنگی ارسال باهاتون تماس می‌گیریم.';
+ document.getElementById('code').textContent=fa(1000+Math.floor(Math.random()*9000)).replace(/٬/g,'');modal.classList.add('show')};
+document.getElementById('close').onclick=()=>modal.classList.remove('show');
+modal.onclick=e=>{if(e.target===modal)modal.classList.remove('show')};
+
+const st=document.getElementById('sticky'),ord=document.getElementById('order');
+addEventListener('scroll',()=>{const r=ord.getBoundingClientRect();st.classList.toggle('show',scrollY>520&&!(r.top<innerHeight&&r.bottom>0))},{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.fade').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
